@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Vercel Profile</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: #ae9f9f;
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    /* Profile Image */
+    .profile-img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      margin-bottom: 15px;
+    }
+
+    section {
+      padding: 30px 20px;
+    }
+
+    .card {
+      background: #fff;
+      margin: 20px auto;
+      max-width: 600px;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      padding: 8px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #000;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #444;
+    }
+
+    footer {
+      padding: 15px;
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Profile Image -->
+    <img
+      src="pf.jpg"
+      alt="Profile"
+      class="profile-img"
+    />
+
+    <h1>Yoon Yadi Khine</h1>
+    <p>Web Learner</p>
+  </header>
+
+  <section class="card">
+    <h2>Education</h2>
+    <p>
+        <p>Computer Science Student</p>
+        <p>Relevant Courseworks: </p>
+       <ul>
+      <li>Programming Fundamentals</li>
+      <li>DBMS</li>
+      <li>NLP</li>
+    </ul>
+      
+    </p>
+  </section>
+
+  
+
+  <section class="card">
+    <h2>Contact</h2>
+    <button onclick="showEmail()">Show Email</button>
+    <p id="email"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 YoonYadiKhine</p>
+  </footer>
+
+  <script>
+    function showEmail() {
+      document.getElementById("email").innerText =
+        "📧 yoonyadikhine@email.com";
+    }
+  </script>
+
+</body>
+</html>
